@@ -1,0 +1,7 @@
+import Link from "next/link";
+import { ArrowUpRight, Instagram, Twitter } from "lucide-react";
+import { BrandMark } from "@/components/ui/brand-mark";
+
+export function SiteFooter() {
+  return <footer className="site-footer"><div className="footer-inner page-wrap"><div className="footer-brand-column"><BrandMark /><p>Good food has a way<br />of making a day.</p><span className="footer-tagline">Cravings, meet their match.</span></div><div className="footer-links-column"><span className="footer-label">A LITTLE LOOK AROUND</span><Link href="/discover">Find your next favourite</Link><Link href="/profile">Your ZIOR corner</Link><Link href="/profile?tab=favourites">The places you love</Link></div><div className="footer-links-column"><span className="footer-label">THE NICE DETAILS</span><Link href="/discover">How ZIOR works <ArrowUpRight size={14} /></Link><Link href="/profile?tab=settings">Your preferences</Link><Link href="/profile?tab=settings">Say hello <ArrowUpRight size={14} /></Link></div><div className="footer-note"><span className="footer-stamp">✳</span><span>Made for<br />the moment.</span></div><div className="footer-bottom"><span>© 2026 ZIOR FOOD CO. MADE WITH A LITTLE LOVE IN MUMBAI.</span><div><a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><Instagram size={16} /></a><a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X"><Twitter size={16} /></a><span>INDIA · ₹ INR</span></div></div></div></footer>;
+}
